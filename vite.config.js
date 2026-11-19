@@ -88,6 +88,8 @@ export default defineConfig({
         admin: page('admin/index.html'),
         notfound: page('404.html'),
         servererror: page('500.html'),
+        unauthorized: page('401.html'),
+        forbidden: page('403.html'),
         csRebuild: page('case-studies/rebuild/index.html'),
         // NDA-gated studies live OUTSIDE the repo (gitignored) — present on
         // dev machines, absent in CI/App Platform clones. Include only what

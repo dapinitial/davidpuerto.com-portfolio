@@ -179,6 +179,7 @@ app.use('/case-studies', (req, res, next) => {
 // (403, not a redirect: these are <img> fetches, not navigations.)
 app.use('/images/case-studies', (req, res, next) => {
   if (authed(req)) return next();
+  if (req.get('sec-fetch-mode') === 'navigate') return res.status(403).sendFile(path.join(dist, '403.html'));
   res.status(403).json({ error: 'Forbidden' });
 });
 
@@ -693,7 +694,8 @@ app.use((err, req, res, next) => {
   if (req.path.startsWith('/api/')) {
     return res.status(status).json({ error: status >= 500 ? 'Server error' : 'Bad request' });
   }
-  res.status(status).sendFile(path.join(dist, '500.html'));
+  const page = status === 401 || status === 403 || status === 404 ? `${status}.html` : '500.html';
+  res.status(status).sendFile(path.join(dist, page));
 });
 
 app.listen(PORT, () => console.log(`davidpuerto.com listening on :${PORT} (${NODE_ENV ?? 'dev'})`));

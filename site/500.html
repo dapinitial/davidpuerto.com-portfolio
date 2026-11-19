@@ -9,26 +9,27 @@
   <title>500 · David Puerto</title>
   <meta name="robots" content="noindex">
   <meta name="ga-id" content="G-EFR802Z0LM">
+  <meta name="error-code" content="500">
   <link rel="stylesheet" href="/css/main.css">
   <link rel="stylesheet" href="/css/interior.css">
   <link rel="stylesheet" href="/css/elements/site-header.css">
   <link rel="stylesheet" href="/css/elements/infinity-loader.css">
-  <link rel="stylesheet" href="/css/elements/rain-fall.css">
   <link rel="stylesheet" href="/css/elements/neon-text.css">
   <link rel="stylesheet" href="/css/elements/glass-button.css">
+  <link rel="stylesheet" href="/css/pages/error.css">
   <script type="module" src="/js/main.js"></script>
   <script type="module" src="/js/error-page.js"></script>
 </head>
 <body>
   <site-header></site-header>
-  <main>
-    <section class="dark-section full-screen centered error-hero">
-      <rain-fall fullpage></rain-fall>
-      <neon-text dim="something shorted out — it's me, not you" bright="500"></neon-text>
-      <p style="position: relative; z-index: 10; margin-top: 24px;">
-        <a class="glass-button" href="/"><span>Go Home</span></a>
-      </p>
-    </section>
+  <main id="main" class="error-lock">
+    <div class="error-copy">
+      <neon-text bright="500" aria-hidden="true"></neon-text>
+      <h1><span class="visually-hidden-code">500: </span>Jammed on our end.</h1>
+        <p>Something shorted out. It's me, not you. Give it a moment and try again.</p>
+      <p class="error-actions"><a class="glass-button" href="/"><span>Go Home</span></a></p>
+    </div>
+    <spacelab-lock enter-href="/"></spacelab-lock>
   </main>
 </body>
 </html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>401 · David Puerto</title>
+  <meta name="robots" content="noindex">
+  <meta name="ga-id" content="G-EFR802Z0LM">
+  <meta name="error-code" content="401">
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/interior.css">
+  <link rel="stylesheet" href="/css/elements/site-header.css">
+  <link rel="stylesheet" href="/css/elements/infinity-loader.css">
+  <link rel="stylesheet" href="/css/elements/neon-text.css">
+  <link rel="stylesheet" href="/css/elements/glass-button.css">
+  <link rel="stylesheet" href="/css/pages/error.css">
+  <script type="module" src="/js/main.js"></script>
+  <script type="module" src="/js/error-page.js"></script>
+</head>
+<body>
+  <site-header></site-header>
+  <main id="main" class="error-lock">
+    <div class="error-copy">
+      <neon-text bright="401" aria-hidden="true"></neon-text>
+      <h1><span class="visually-hidden-code">401: </span>Not your combination yet.</h1>
+        <p>This one needs a sign-in first.</p>
+        <p><a href="/login/">Sign in</a>, or head home.</p>
+      <p class="error-actions"><a class="glass-button" href="/"><span>Go Home</span></a></p>
+    </div>
+    <spacelab-lock enter-href="/"></spacelab-lock>
+  </main>
+</body>
+</html>

@@ -9,29 +9,29 @@
   <title>404 · David Puerto</title>
   <meta name="robots" content="noindex">
   <meta name="ga-id" content="G-EFR802Z0LM">
+  <meta name="error-code" content="404">
   <meta name="not-found" content="1">
   <script src="/boot/arriving.js"></script>
   <link rel="stylesheet" href="/css/main.css">
   <link rel="stylesheet" href="/css/interior.css">
   <link rel="stylesheet" href="/css/elements/site-header.css">
-  <link rel="stylesheet" href="/css/elements/scroll-progress.css">
   <link rel="stylesheet" href="/css/elements/infinity-loader.css">
-  <link rel="stylesheet" href="/css/elements/rain-fall.css">
   <link rel="stylesheet" href="/css/elements/neon-text.css">
   <link rel="stylesheet" href="/css/elements/glass-button.css">
+  <link rel="stylesheet" href="/css/pages/error.css">
   <script type="module" src="/js/main.js"></script>
   <script type="module" src="/js/error-page.js"></script>
 </head>
 <body>
   <site-header></site-header>
-  <main>
-    <section class="dark-section full-screen centered error-hero">
-      <rain-fall fullpage></rain-fall>
-      <neon-text dim="nada más por aquí... this page doesn't exist" bright="404"></neon-text>
-      <p style="position: relative; z-index: 10; margin-top: 24px;">
-        <a class="glass-button" href="/"><span>Go Home</span></a>
-      </p>
-    </section>
+  <main id="main" class="error-lock">
+    <div class="error-copy">
+      <neon-text bright="404" aria-hidden="true"></neon-text>
+      <h1><span class="visually-hidden-code">404: </span>Wrong combination.</h1>
+        <p>Nothing opens here. The page you asked for doesn't exist, or it moved. Try the lock, or head home.</p>
+      <p class="error-actions"><a class="glass-button" href="/"><span>Go Home</span></a></p>
+    </div>
+    <spacelab-lock enter-href="/"></spacelab-lock>
   </main>
 </body>
 </html>
