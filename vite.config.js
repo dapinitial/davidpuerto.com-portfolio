@@ -77,6 +77,7 @@ export default defineConfig({
       input: {
         home: page('index.html'),
         about: page('about-me/index.html'),
+        next: page('next/index.html'),   // PROTOTYPE (branch platinum): the About Me as the home page
         approach: page('approach/index.html'),
         contact: page('contact/index.html'),
         resume: page('resume/index.html'),
